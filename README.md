@@ -1,73 +1,41 @@
-# PCB Design Learning Journey
+# PCB Design Learning
 
-Welcome to my PCB Design Learning Repository!
+Welcome to my PCB Design Learning repository!
 
-This repository documents my journey of learning Printed Circuit Board (PCB) design, from electronic circuit fundamentals to PCB layout, routing, testing, and manufacturing.
+I'm currently learning PCB design and exploring how electronic circuits are designed and converted into actual circuit boards.
 
-## 🎯 Learning Objectives
+I created this repository to document my learning journey, practise new concepts, and upload the PCB projects I work on along the way.
 
-- Understand PCB design fundamentals.
-- Learn schematic creation using KiCad.
-- Understand electronic components and footprints.
-- Practise component placement and PCB routing.
-- Learn copper zones and grounding techniques.
-- Perform Electrical Rules Check (ERC) and Design Rules Check (DRC).
-- Generate Gerber files for PCB manufacturing.
-- Develop practical hardware design projects.
+## What I'm Learning
 
-## 🛠️ Software and Tools
+- Basics of PCB design
+- Electronic components and their functions
+- Circuit and schematic design
+- Component selection and footprint assignment
+- PCB layout and component placement
+- Track routing and copper zones
+- Grounding and power connections
+- Electrical Rules Check (ERC)
+- Design Rules Check (DRC)
+- Gerber file generation and PCB fabrication
 
-- KiCad – Schematic and PCB design.
-- GitHub – Project documentation and version control.
+## Tools & Technologies
 
-## 📂 Repository Structure
+- **KiCad** – PCB and schematic design
+- **Arduino** – Microcontroller-based projects
+- **ESP32** – Embedded and IoT projects
+- **Git & GitHub** – Project documentation and version control
 
-- `01_Fundamentals` – PCB design concepts.
-- `02_KiCad_Learning` – Software practice and exercises.
-- `03_PCB_Projects` – Practical PCB design projects.
-- `04_Resources` – Learning resources and references.
-- `05_Learning_Log` – Progress and lessons learned.
+## My Projects
 
-## 🚀 Current Project: Pulse Oximeter PCB
+I'll be adding my PCB design projects here one by one. Each project will have its own folder with the design files, circuit diagrams, PCB layouts, screenshots, and notes about what I learned.
 
-**Project Status:** PCB Layout and DRC debugging.
+## My Goal
 
-### Components Identified
+My goal is to understand PCB design practically, improve my hardware design skills, and eventually become confident enough to design and develop my own electronic circuits and PCBs.
 
-- Arduino Nano – Main microcontroller.
-- MAX30102 – Heart rate and SpO₂ sensor.
-- SSD1306 – OLED display.
-- Push buttons – User interaction.
-- LED – Status indication.
-- Resistors – Current limiting and circuit support.
-
-### Current Learning Activities
-
-- Schematic design.
-- Component footprint assignment.
-- PCB component placement.
-- Copper track routing.
-- GND copper zone creation.
-- DRC error identification and debugging.
-
-## 📈 Learning Progress
-
-- [x] Basic schematic design
-- [x] Electrical Rules Check (ERC)
-- [x] Initial PCB layout
-- [x] Copper zone creation
-- [x] Resolve all DRC errors and warnings
-- [x] Complete PCB routing review
-- [x] Generate Gerber files
-
-## 📌 Future Goals
-
-- Design independent PCBs.
-- Develop embedded hardware projects.
-- Learn multilayer PCB design.
-- Understand EMI/EMC and signal integrity.
-- Build manufacturing-ready electronic products.
+This repository will be updated as I learn new concepts and work on more projects.
 
 ---
 
-*This repository is a continuous record of my PCB design learning and practical engineering experience.*
+*Learning step by step, one circuit at a time!*
