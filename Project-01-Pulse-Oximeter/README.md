@@ -31,9 +31,11 @@ The project is designed to measure heart rate and estimate blood oxygen saturati
 
 The PCB design was completed successfully.
 
-- Final schematic design
-- Completed PCB layout
-- 3D PCB model
+1.Final schematic design
+
+2.Completed PCB layout
+
+3. Final PCB model
 
 ## Project Images
 
