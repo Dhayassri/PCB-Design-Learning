@@ -7,6 +7,7 @@ This is one of my beginner PCB design projects, created as part of my PCB design
 The project is designed to measure heart rate and estimate blood oxygen saturation (SpO₂) using the MAX30102 sensor. An Arduino Nano processes the sensor data, and an SSD1306 OLED display is used to display the readings.
 
 ## Components Used
+
 - Arduino Nano
 - MAX30102 Sensor
 - SSD1306 OLED Display
@@ -15,9 +16,11 @@ The project is designed to measure heart rate and estimate blood oxygen saturati
 - Resistors
 
 ## Software Used
+
 - KiCad
 
 ## What I Learned
+
 - Schematic design
 - Component selection and footprint assignment
 - PCB layout and component placement
@@ -29,20 +32,22 @@ The project is designed to measure heart rate and estimate blood oxygen saturati
 
 ## Project Results
 
-The PCB design was completed successfully.
+The PCB design was completed successfully using KiCad.
 
-1.Final schematic design
+### 1. Schematic Design
 
-2.Completed PCB layout
+![Schematic Design](Images/schematic.png)
 
-3. Final PCB model
+### 2. PCB Layout
 
-## Project Images
+![PCB Layout](Images/pcb.png)
 
-The schematic, PCB layout, and 3D model screenshots are included in the project folder.
+### 3. 3D PCB Model
 
----
+![3D PCB Model](Images/3D%20model.png)
 
-**Project Status:** PCB Design Completed
+## Project Status
+
+**PCB Design Completed**
 
 *One step forward in my PCB design learning journey!*
