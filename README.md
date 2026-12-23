@@ -42,8 +42,6 @@ Each project will have its own folder containing relevant schematics, PCB layout
 - Copper Zones and Ground Planes
 - Power Distribution
 - ERC and DRC
-- PCB Manufacturing and Fabrication
-- Embedded Hardware Development
 
 ## 🚀 Project Collection
 
