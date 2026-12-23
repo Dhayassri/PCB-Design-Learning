@@ -44,15 +44,15 @@ This project was completed as part of my hands-on learning journey in PCB design
 
 ### 1. Schematic Design
 
-![Gamepad Schematic](Images/gamepad_schematic.png)
+![Gamepad Schematic](./IMAGES/gamepad_schematic.png)
 
 ### 2. PCB Layout
 
-![Gamepad PCB Layout](Images/gamepad_pcb.png)
+![Gamepad PCB Layout](IMAGES/gamepad_pcb.png)
 
 ### 3. 3D PCB View
 
-![Gamepad 3D View](Images/gamepad_3d.png)
+![Gamepad 3D View](IMAGES/gamepad_3d.png)
 
 ## Key Learning Outcomes
 
